@@ -1,5 +1,5 @@
 # Viktor Hadzhiyski
-**Full-Stack Developer | London, UK**
+**Aspiring Engineer | London, UK**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/viktor-h-7996b119b/)
 
@@ -63,6 +63,6 @@ Three.js app with GLTF import + orbit controls.
 * Google Foundations in Marketing & E-commerce (2023)
 * BSc Psychology & Counselling, University of Greenwich (2019)
 
-## 💡 Always up for projects where automation or custom tooling can make a **real dent in wasted time**.
+## 💡 Always up for projects where automation or custom tooling can make a **dent in wasted time** get in touch.
 
 *“network gopher” by egonelbre — under the repository [gophers](https://github.com/egonelbre/gophers)*
