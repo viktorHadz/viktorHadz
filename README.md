@@ -1,20 +1,21 @@
 # Viktor Hadzhiyski
-**Aspiring Engineer | London, UK**
+**Software Developer | London, UK**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/viktor-h-7996b119b/)
 
 ## 👋 About Me
 
-I build software that replaces spreadsheets, email chains, and manual processes with tools people actually use. For the past 3 years, I've been working across the stack — from scrappy prototypes to production deployments — while shipping client websites and automation tools on the side.
+I'm a full-stack developer who likes building things that actually run in production. I work across the stack: APIs, front-end, state, data, deployment. I care about code that's
+clear to read, easy to debug, and reliable over time.
 
-Currently I work at **Teesside University** as a Student Support Officer, where the apps I've written (attendance tracker, induction tools, reporting pipelines) are now part of staff workflow.
+Currently I work at **Teesside University**, where the apps I've written (attendance tracker, induction tools, surevey generators ) are now part of staff workflow.
 
 ## 🛠️ Tech I Use
 
 * **Frontend:** Vue, React, Alpine.js, Tailwind, HTML/CSS/JS
-* **Backend:** Node.js, Express, Python
+* **Backend:** Node.js, Express, Python, SQL
 * **Databases:** SQLite, Supabase, Firebase
-* **Infra / DevOps:** Linux (Debian/Ubuntu), Nginx, Cloudflare, AWS, GCP, CI/CD
+* **Infra / DevOps:** Linux (Debian/Arch), Nginx, Cloudflare, AWS, GCP, CI/CD
 * **Other Tools:** Three.js, GSAP, Zod, matplotlib, python-docx
 
 I'm strongest in **JavaScript + Node.js**, comfortable in Python for automation, and always tinkering with new things (currently Go)
@@ -22,39 +23,39 @@ I'm strongest in **JavaScript + Node.js**, comfortable in Python for automation,
 
 ## 🚀 Projects
 
-### 🧾 Invo-king.work
+### Invo-king.work
 Custom invoicing system replacing messy spreadsheets. Handles Google OAuth login, data validation, PDF invoices, and reporting.  
 **Stack:** Node.js, Express, SQLite, Alpine.js, Tailwind, Zod
 
-### 🔐 TheWatchmaker.uk 
+### TheWatchmaker.uk 
 Auth-gated site with rate limiting, server-side logging, and a hardened deployment pipeline on Debian + Nginx.  
 **Stack:** Vue, Supabase, Nginx, Debian/Linux, Cloudflare, CI/CD, Resend
 
-### 💄 Fukla.me 
+### Fukla.me 
 Beauty salon website with Firebase photo admin panel. Migrated from AWS to Cloudflare Pages → cut hosting costs and sped up load times.  
 **Stack:** React, Firebase Auth/Storage, Tailwind, Vite, Cloudflare Pages
 
-### 📊 Automated Survey Reporting
+### Automated Survey Reporting
 CLI tool that chews through CSV/Excel and spits out Word docs with 70+ charts/tables. Turned reporting from **days → minutes** for my team.  
 **Stack:** Python, matplotlib, python-docx
 
-### 🌍 3D Earth Viewer
+### 3D Earth Viewer
 Three.js app with GLTF import + orbit controls.  
 **Stack:** Three.js, Vite, JavaScript modules
 
-## 📌 Other Work
+## Other Work
 
-* **Internal Tools (Teesside Uni):** Attendance tracker, induction checklists, document tracker — now standard staff tools
+* **Internal Tools:** Attendance tracker, induction checklists, document tracker — now standard staff tools
 * **ASCII Printer:** Browser tool that converts images into ASCII art (repo)
-* **Material Ordering Automation (WIP):** Procurement helper for a construction firm (Node.js + SQL)
+* **Material Ordering Automation (WIP):** Procurement helper for a construction firm (Node.js + SQL) (Not publicly available)
 * **GSAP/Vue Experiments:** Animation + graphics portfolio (repo)
 
-## 🎯 Professional Impact
+## 🎯 Highlights
 
-* Cut survey reporting time from *days to minutes* with Python automation
-* Built attendance & induction tools now used daily by university staff
+* Reduced survey reporting process from **days → minutes**
+* Built internal apps now used daily by multiple departments
 * Delivered cost-saving client migrations (AWS → Cloudflare Pages)
-* Authored SQL/process docs that standardized workflows across teams
+* Wrote SQL/process documentation used across teams
 
 ## 🎓 Recent Learning
 
@@ -63,6 +64,6 @@ Three.js app with GLTF import + orbit controls.
 * Google Foundations in Marketing & E-commerce (2023)
 * BSc Psychology & Counselling, University of Greenwich (2019)
 
-## 💡 Always up for projects where automation or custom tooling can make a **dent in wasted time** get in touch.
+## 💡 Always up for projects where automation or custom tooling can make a **dent in wasted time**.
 
 *“network gopher” by egonelbre — under the repository [gophers](https://github.com/egonelbre/gophers)*
